@@ -5,7 +5,7 @@ Welcome to the hackpad wiki!
 2. Create credentials at https://console.developers.google.com/apis/credentials
 
     * JavaScript Source http://yourhackpad.com
-    * Redirection URI: http://myhackpad.com/ep/account/openid
+    * Redirection URI: http://yourhackpad.com/ep/account/openid
 
 3. Add config in etherpad/etc/etherpad.local.properties 
     ```
