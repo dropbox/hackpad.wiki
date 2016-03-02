@@ -1,6 +1,6 @@
 Welcome to the hackpad wiki!
 
-## Login withg Google account:
+## Login with Google account:
 1. Create Project at  https://console.developers.google.com/
 2. Create credentials at https://console.developers.google.com/apis/credentials
 
