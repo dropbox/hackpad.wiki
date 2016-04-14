@@ -13,4 +13,4 @@ Welcome to the hackpad wiki!
     googleClientSecret = Your ClientSecret
     ```
 
-4. Restart  hackpad and login using google account!
+4. Restart hackpad and login with your google account :smile: 
